@@ -1,0 +1,18 @@
+ALGORITMO Adicionar_Tarefa
+
+
+INICIO
+
+    VAR nomeTarefa: texto
+
+    ESCREVER "Digite o nome da tarefa:"
+    LER nomeTarefa
+
+    SE nomeTarefa estiver vazio ENTÃO
+        ESCREVER "o nome da tarefa é obrigatorio."
+    SENÃO  
+        Adicionar nomeTarefa á lista de tarefas
+        Definir estado da nova tarefa como "Pendente"
+        ESCREVER "Tarefa adicionada com sucesso."
+    FIMSE
+FIM

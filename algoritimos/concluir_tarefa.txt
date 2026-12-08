@@ -1,0 +1,16 @@
+ALGORITMO concluir_tarefa
+
+INICIO
+   
+    VAR nomeTarefa: texto
+
+    ESCREVER "Digite o nome da tarefa que deseja concluir:"
+    LER nomeTarefa
+
+    SE nomeTarefa existir na lista de tarefas ENTÃO 
+        alterar estado da tarefa para "concluida"
+        ESCREVER "Tarefa concluida com sucesso."
+    SENÃO
+        ESCREVER "Tarefa não encontrada."
+    FIMSE
+FIM
