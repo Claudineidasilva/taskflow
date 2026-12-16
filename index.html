@@ -1,0 +1,124 @@
+<!DOCTYPE html> 
+<html lang="pt-PT">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content=" aplicação de gestão de tarefas">
+    <title>TaskFlow</title>
+</head>
+<body>
+
+<header>
+    <h1>TaskFlow</h1>
+    <p>Gestão de tarefas</p>
+
+    <nav>
+        <a href="#nova-tarefa">Nova tarefa</a>
+        <a href="#lista-tarefas">Lista de tarefas</a>
+    </nav>
+</header>
+    
+<main>
+    <section id="nova-tarefa">
+        <h2>Nova tarefa</h2>
+
+        <form>
+            <label for="titulo">Título da tarefa:</label>
+            <input type="text" id="titulo" name="titulo" required>
+
+            <br><br>
+
+            <label for="descricao">Descrição:</label>
+            <textarea id="descricao" name="descricao"></textarea>
+
+            <br><br>
+
+            <label for="data">Data limite:</label>
+            <input type="date" id="data" name="data" required>
+
+            <br><br>
+
+            <label for="prioridade">Prioridade:</label>
+            <select id="prioridade" name="prioridade">
+                <option value="baixa">Baixa</option>
+                <option value="normal" selected>Normal</option>
+                <option value="alta">Alta</option>
+            </select>
+
+            <br><br>
+
+            <button type="submit">Adicionar tarefa</button>
+        </form>
+    </section>
+    <section id="lista-tarefas">
+    <h2>Lista de tarefas</h2>
+
+    <table>
+        <caption>Tarefas registadas</caption>
+        <thead>
+            <tr>
+                <th scope="col">Título</th>
+                <th scope="col">Descrição</th>
+                <th scope="col">Data limite</th>
+                <th scope="col">Prioridade</th>
+                <th scope="col">Estado</th>
+                <th scope="col">Concluída</th>
+                <th scope="col">Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+<tr>
+    <td>Estudar HTML</td>
+    <td>Rever os elementos HTML</td>
+    <td>18/12/2026</td>
+    <td>Alta</td>
+    <td>Pendente</td>
+    <td>
+        <input type="checkbox" aria-label="Concluir tarefa Estudar HTML">
+    </td>
+    <td>
+        <button type="button">Editar</button>
+        <button type="button">Eliminar</button>
+    </td>
+</tr>
+<tr>
+    <td>Rever os apontamentos</td>
+    <td>Estudar os conteúdos do módulo 2</td>
+    <td>20/12/2026</td>
+    <td>Normal</td>
+    <td>Concluída</td>
+    <td>
+        <input type="checkbox" aria-label="Concluir tarefa Rever os apontamentos" checked>
+    </td>
+    <td>
+        <button type="button">Editar</button>
+        <button type="button">Eliminar</button>
+    </td>
+</tr>
+<tr>
+    <td>Organizar ficheiros</td>
+    <td>Organizar os ficheiros do projeto</td>
+    <td>22/12/2026</td>
+    <td>Baixa</td>
+    <td>Pendente</td>
+    <td>
+        <input type="checkbox" aria-label="Concluir tarefa Organizar ficheiros">
+    </td>
+    <td>
+        <button type="button">Editar</button>
+        <button type="button">Eliminar</button>
+    </td>
+</tr>
+        </tbody>
+    </table>
+</section>
+</main>
+
+<footer>
+    <p>TaskFlow - Projeto integrado</p>
+    <p>Técnico de Programação Fullstack</p>
+    <p>2026</p>
+</footer>
+
+</body>
+</html>
